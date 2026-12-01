@@ -1,6 +1,6 @@
 {
- "key": "91da93f",
- "stars": 58,
+ "key": "74a6aeac",
+ "stars": 72,
  "contributions": 11992,
  "repos": 8,
  "followers": 8,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -138,7 +142,7 @@
    "url": "https://github.com/sepiol026-wq/Kestrel",
    "text": "Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations.",
    "fork": false,
-   "stars": 47,
+   "stars": 61,
    "language": "Python",
    "topics": [
     "ai-agent",
