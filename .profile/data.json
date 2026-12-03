@@ -1,13 +1,13 @@
 {
- "key": "74a6aeac",
+ "key": "6db407dc",
  "stars": 72,
  "contributions": 11992,
  "repos": 8,
- "followers": 8,
+ "followers": 9,
  "languages": [
   [
    "Python",
-   134814656
+   134815171
   ],
   [
    "TypeScript",
@@ -123,10 +123,18 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
-   null,
    null,
    null
   ]
