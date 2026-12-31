@@ -1,5 +1,5 @@
 {
- "key": "d8eec28b",
+ "key": "4aa84c74",
  "stars": 88,
  "contributions": 12857,
  "repos": 8,
@@ -11,7 +11,7 @@
   ],
   [
    "TypeScript",
-   47502249
+   47508141
   ],
   [
    "JavaScript",
@@ -19,7 +19,7 @@
   ],
   [
    "CSS",
-   604164
+   607414
   ],
   [
    "TeX",
@@ -128,9 +128,13 @@
    {
     "c": 6,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
